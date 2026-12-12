@@ -12,7 +12,8 @@ const SETUP_PROVIDER_ORDER = [
   LLMProviders.Celeris,
   LLMProviders.HuggingFace,
   LLMProviders.Groq,
-  LLMProviders.Cerebras
+  LLMProviders.Cerebras,
+  LLMProviders.AIMLAPI
 ]
 
 const REASONING_EFFORTS = [
@@ -1617,7 +1618,81 @@ export const LLM_MODEL_CATALOG: readonly LLMModelCatalogEntry[] = [
   /**
    * @see https://router.huggingface.co/v1/models
    */
-  { provider: LLMProviders.HuggingFace, model: 'zai-org/GLM-5.3-Flash', label: 'GLM-5.3-Flash', reasoning: AUTO_REASONING, speed: AUTO_SPEED, inputMediaTypes: IMAGE_INPUTS }
+  { provider: LLMProviders.HuggingFace, model: 'zai-org/GLM-5.3-Flash', label: 'GLM-5.3-Flash', reasoning: AUTO_REASONING, speed: AUTO_SPEED, inputMediaTypes: IMAGE_INPUTS },
+
+  /**
+   * @see https://api.aimlapi.com/v1/models
+   */
+  {
+    provider: LLMProviders.AIMLAPI,
+    model: 'deepseek/deepseek-v4.1-flash',
+    contextWindowTokens: 1_048_576,
+    label: 'DeepSeek V4.1 Flash',
+    recommended: true,
+    reasoning: AUTO_REASONING,
+    speed: AUTO_SPEED,
+    inputMediaTypes: ['image/png', 'image/jpeg']
+  },
+  /**
+   * @see https://api.aimlapi.com/v1/models
+   */
+  {
+    provider: LLMProviders.AIMLAPI,
+    model: 'z-ai/glm-5.3-flash',
+    contextWindowTokens: 1_048_576,
+    label: 'GLM 5.3 Flash',
+    reasoning: AUTO_REASONING,
+    speed: AUTO_SPEED,
+    inputMediaTypes: ['image/png', 'image/jpeg']
+  },
+  /**
+   * @see https://api.aimlapi.com/v1/models
+   */
+  {
+    provider: LLMProviders.AIMLAPI,
+    model: 'alibaba/qwen3.8-flash',
+    contextWindowTokens: 1_000_000,
+    label: 'Qwen3.8 Flash',
+    reasoning: AUTO_REASONING,
+    speed: AUTO_SPEED,
+    inputMediaTypes: ['image/png', 'image/jpeg']
+  },
+  /**
+   * @see https://api.aimlapi.com/v1/models
+   */
+  {
+    provider: LLMProviders.AIMLAPI,
+    model: 'moonshot/kimi-k3',
+    contextWindowTokens: 1_048_576,
+    label: 'Kimi K3',
+    reasoning: AUTO_REASONING,
+    speed: AUTO_SPEED,
+    inputMediaTypes: ['image/png', 'image/jpeg']
+  },
+  /**
+   * @see https://api.aimlapi.com/v1/models
+   */
+  {
+    provider: LLMProviders.AIMLAPI,
+    model: 'anthropic/claude-sonnet-5.5',
+    contextWindowTokens: 1_000_000,
+    label: 'Claude Sonnet 5.5',
+    reasoning: AUTO_REASONING,
+    speed: AUTO_SPEED,
+    inputMediaTypes: ['image/png', 'image/jpeg']
+  },
+  /**
+   * @see https://api.aimlapi.com/v1/models
+   */
+  {
+    provider: LLMProviders.AIMLAPI,
+    model: 'openai/gpt-5.6-sol',
+    contextWindowTokens: 1_050_000,
+    label: 'GPT-5.6 Sol',
+    reasoning: AUTO_REASONING,
+    speed: AUTO_SPEED,
+    inputMediaTypes: ['image/png', 'image/jpeg']
+  }
 ]
 
 /**

@@ -111,6 +111,15 @@ export const LLM_PROVIDER_ACCOUNT_CONFIGS: ReadonlyArray<LLMProviderAccountConfi
       fellowAPIKeyEnvs: ['HF_TOKEN'],
       apiKeyEnv: 'LEON_HUGGINGFACE_API_KEY',
       apiKeyURL: 'https://huggingface.co/settings/tokens'
+    },
+    {
+      label: 'AI/ML API',
+      value: LLMProviders.AIMLAPI,
+      baseURL: 'https://api.aimlapi.com/v1',
+      aliases: ['aiml', 'aiml-api'],
+      fellowAPIKeyEnvs: ['AIMLAPI_API_KEY', 'AIML_API_KEY'],
+      apiKeyEnv: 'LEON_AIMLAPI_API_KEY',
+      apiKeyURL: 'https://aimlapi.com/app/keys'
     }
   ])
 

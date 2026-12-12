@@ -200,7 +200,8 @@ export const configSchemaObject = strictObject({
       huggingface: llmProvider,
       cerebras: llmProvider,
       groq: llmProvider,
-      celeris: llmProviderWithBaseURL
+      celeris: llmProviderWithBaseURL,
+      aimlapi: llmProvider
     }, 'Endpoint and authentication settings for supported model providers.')
   }, 'Model targets, inference preferences and provider connections for the profile.'),
   mood: strictObject({

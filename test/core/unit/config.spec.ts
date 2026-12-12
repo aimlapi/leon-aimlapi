@@ -318,6 +318,11 @@ describe('ConfigManager', () => {
             api_key: {
               env: 'LEON_CELERIS_API_KEY'
             }
+          },
+          aimlapi: {
+            api_key: {
+              env: 'LEON_AIMLAPI_API_KEY'
+            }
           }
         }
       },

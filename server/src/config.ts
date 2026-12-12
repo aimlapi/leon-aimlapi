@@ -192,6 +192,13 @@ const DEFAULT_CONFIG: LeonConfig = {
             LLMProviders.Celeris
           ).apiKeyEnv
         }
+      },
+      aimlapi: {
+        api_key: {
+          env: getRequiredLLMProviderAccountConfig(
+            LLMProviders.AIMLAPI
+          ).apiKeyEnv
+        }
       }
     }
   }

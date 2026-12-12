@@ -23,7 +23,8 @@ export enum LLMProviders {
   MoonshotAI = 'moonshotai',
   Cerebras = 'cerebras',
   HuggingFace = 'huggingface',
-  Celeris = 'celeris'
+  Celeris = 'celeris',
+  AIMLAPI = 'aimlapi'
 }
 
 export enum ActionCallingStatus {
