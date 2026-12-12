@@ -55,6 +55,19 @@ afterAll(async () => {
   }
 })
 
+it('offers the AI/ML API MCP server as an opt-in catalog entry on its official host', async () => {
+  await owner('mcp-owner-b', async () => {
+    const entry = (await catalog.TOOL_CATALOG.list()).find((entry) => entry.catalogId === 'search_web.aimlapi')
+    expect(entry).toMatchObject({ kind: 'mcp', installed: false, connected: false })
+    const definition = (await catalog.toolDefinitions()).find((entry) => entry.manifest.tool_id === 'aimlapi')
+    expect(definition?.manifest).toMatchObject({
+      toolkit_id: 'search_web',
+      distribution: 'extension',
+      source: { type: 'mcp', transport: 'http', url: 'https://mcp.aimlapi.com/mcp' }
+    })
+  })
+})
+
 it('keeps suggestions offline and profile installations distinct from enablement and discovery', async () => {
   const server = await startMCPFixture()
   servers.push(server)

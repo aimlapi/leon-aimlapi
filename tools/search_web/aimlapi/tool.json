@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/tool-schemas/tool.json",
+  "tool_id": "aimlapi",
+  "toolkit_id": "search_web",
+  "name": "AI/ML API",
+  "version": "1.0.0",
+  "description": "Search and read the web, parse documents and run AI/ML API models through its official MCP server.",
+  "icon_name": "apps-2-ai-line",
+  "author": {
+    "name": "AI/ML API",
+    "github": "aimlapi"
+  },
+  "maintainers": [
+    {
+      "name": "AI/ML API",
+      "github": "aimlapi"
+    }
+  ],
+  "distribution": "extension",
+  "maintenance": "community",
+  "source": { "type": "mcp", "transport": "http", "url": "https://mcp.aimlapi.com/mcp" },
+  "functions": {}
+}
